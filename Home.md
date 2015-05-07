@@ -32,15 +32,5 @@ The sources (websites) of the text files ( such as Quran text, Translation text 
 + Saving Ayahs as Bookmarks
 
 ## ScreenShots
-![Main Screen](https://github.com/frrahat/Quran-For-My-Android/blob/master/screenShots/Screenshot_2015-04-25-15-55-56.png)
-
-![Search Screen](https://github.com/frrahat/Quran-For-My-Android/blob/master/screenShots/Screenshot_2015-04-25-15-56-18.png)
-
-![Surah List](https://github.com/frrahat/Quran-For-My-Android/blob/master/screenShots/Screenshot_2015-04-25-15-56-53.png)
-
-![Searching for text : moon](https://github.com/frrahat/Quran-For-My-Android/blob/master/screenShots/Screenshot_2015-04-25-16-00-04.png)
-
-![Word By Word Translation Screen](https://github.com/frrahat/Quran-For-My-Android/blob/master/screenShots/Screenshot_2015-04-25-16-00-47.png)
-
-![Saved Bookmarks](https://github.com/frrahat/Quran-For-My-Android/blob/master/screenShots/Screenshot_2015-04-25-17-01-30.png)
+![Main Screen](https://github.com/frrahat/Quran-For-My-Android/blob/master/screenShots/home screen v.1.3.0.png) ![Search Screen](https://github.com/frrahat/Quran-For-My-Android/blob/master/screenShots/search screen v.1.2.0.png) ![Surah List](https://github.com/frrahat/Quran-For-My-Android/blob/master/screenShots/surah list v.1.2.0.png) ![Searching for text : moon](https://github.com/frrahat/Quran-For-My-Android/blob/master/screenShots/search example v.1.2.0.png) ![Word By Word Translation Screen](https://github.com/frrahat/Quran-For-My-Android/blob/master/screenShots/word by word text v.1.2.0.png) ![Saved Bookmarks](https://github.com/frrahat/Quran-For-My-Android/blob/master/screenShots/bookmarks v.1.3.0.png)
 
